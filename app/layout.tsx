@@ -12,9 +12,20 @@ const brolimo = Arimo({
   variable: "--font-brolimo",
 })
 
+const description = "Full stack developer in Addis Ababa, building engaging and intuitive web experiences."
+
 export const metadata: Metadata = {
+  metadataBase: new URL("https://fenetgirma.vercel.app"),
   title: "Fenet Girma",
-  description: "Creative Developer Portfolio",
+  description,
+  openGraph: {
+    title: "Fenet Girma | Full Stack Developer",
+    description,
+    url: "/",
+    siteName: "Fenet Girma",
+    type: "website",
+  },
+  twitter: { card: "summary_large_image" },
   icons: {
     icon: [
       { url: "/icon.png", type: "image/png", sizes: "192x192" },
