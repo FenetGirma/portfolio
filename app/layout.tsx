@@ -14,7 +14,14 @@ const brolimo = Arimo({
 
 export const metadata: Metadata = {
   title: "Fenet Girma",
-  description: "Creative Developer Portfolio"
+  description: "Creative Developer Portfolio",
+  icons: {
+    icon: [
+      { url: "/icon.png", type: "image/png", sizes: "192x192" },
+      { url: "/favicon.ico", sizes: "48x48" },
+    ],
+    apple: "/apple-icon.png",
+  },
 }
 
 export default function RootLayout({

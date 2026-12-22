@@ -1,69 +1,32 @@
 "use client"
 
-import { useEffect, useState } from "react"
-import { HowIDoIt } from "@/components/how"
+import { useState } from "react"
+import { LoadingScreen } from "@/components/loading-screen"
 import { PortfolioHero } from "@/components/portfolio-hero"
 import { AboutSection } from "@/components/about"
-import CarouselGallery from "@/components/project"
+import ProjectSheets from "@/components/project-sheets"
 import ContactHero from "@/components/contact"
+import { SleepyTab } from "@/components/sleepy-tab"
 import Testimonial from "@/components/testimonial"
 
-export default function LoadingScreen() {
-  const [count, setCount] = useState(0)
-  const [loadingComplete, setLoadingComplete] = useState(false)
-  const target = 10
-
-  useEffect(() => {
-    if (count < target) {
-      const timer = setTimeout(() => {
-        setCount(count + 1)
-      }, 150)
-      return () => clearTimeout(timer)
-    } else {
-      setTimeout(() => setLoadingComplete(true), 500)
-    }
-  }, [count])
-
-  if (loadingComplete) {
-    return (
-      <main>
-        <PortfolioHero />
-        <AboutSection />
-        {/* <HowIDoIt /> */}
-          <CarouselGallery />
-      
-        <Testimonial />
-        
-        <ContactHero />
-        
-      </main>
-    )
-  }
+export default function Home() {
+  const [revealed, setRevealed] = useState(false)
 
   return (
-    <div className="min-h-screen bg-white flex flex-col items-center justify-center relative">
-      {/* Loading text - top left */}
-      <div className="absolute top-12 left-12">
-        <p className="text-sm tracking-[0.3em] text-foreground font-light">LOADING</p>
-      </div>
+    <>
+      <SleepyTab />
+      <LoadingScreen onReveal={() => setRevealed(true)} />
+      <main>
+        {/* A new key replays the hero's entrance as the loading screen lifts. */}
+        <PortfolioHero key={revealed ? "revealed" : "waiting"} />
+        <AboutSection />
+        {/* <HowIDoIt /> */}
+        <ProjectSheets />
 
-      {/* Spinner - top center */}
-      {/* <div className="absolute top-12 left-1/2 -translate-x-1/2">
-        <div className="w-8 h-8 border-2 border-foreground/20 border-t-foreground rounded-full animate-spin" />
-      </div> */}
+        <Testimonial />
 
-      {/* Counter - center */}
-      <div className="flex items-center gap-4">
-        <span className="text-[12rem] font-bold leading-none text-foreground">{count.toString().padStart(2, "0")}</span>
-        <span className="text-[12rem] font-bold leading-none text-muted-foreground/30">
-          {target.toString().padStart(2, "0")}
-        </span>
-      </div>
-
-      {/* Please wait text - bottom right */}
-      <div className="absolute bottom-12 right-12">
-        <p className="text-sm tracking-[0.3em] text-foreground font-light">PLEASE WAIT</p>
-      </div>
-    </div>
+        <ContactHero />
+      </main>
+    </>
   )
 }

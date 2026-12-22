@@ -124,7 +124,78 @@
   * {
     @apply border-border outline-ring/50;
   }
+  html, body {
+    overflow-x: clip; /* not hidden: that breaks position: sticky */
+    max-width: 100vw;
+  }
   body {
     @apply bg-background text-foreground;
   }
+}
+
+/* Inspo Outline Stroke Typography */
+.text-stroke-inspo {
+  color: transparent;
+  -webkit-text-stroke: 2px #1a1a1a;
+  paint-order: stroke fill;
+}
+
+@media (min-width: 768px) {
+  .text-stroke-inspo {
+    -webkit-text-stroke: 3px #1a1a1a;
+  }
+}
+
+.text-stroke-inspo-white {
+  color: #ffffff;
+  -webkit-text-stroke: 2px #1a1a1a;
+  paint-order: stroke fill;
+}
+
+@media (min-width: 768px) {
+  .text-stroke-inspo-white {
+    -webkit-text-stroke: 3px #1a1a1a;
+  }
+}
+
+.text-stroke-inspo-hover {
+  color: transparent;
+  -webkit-text-stroke: 2px #1a1a1a;
+  transition: color 0.3s ease, -webkit-text-stroke 0.3s ease, transform 0.3s ease;
+}
+
+@media (min-width: 768px) {
+  .text-stroke-inspo-hover {
+    -webkit-text-stroke: 3px #1a1a1a;
+  }
+}
+
+.text-stroke-inspo-hover:hover {
+  color: #1a1a1a;
+}
+
+
+/* Loading screen */
+.loader-zzz {
+  animation: loader-zzz 1.5s linear infinite;
+}
+@keyframes loader-zzz {
+  0% { transform: translate(0, 0.6em) scale(0.6); opacity: 0; }
+  30% { opacity: 1; }
+  100% { transform: translate(0.9em, -1.4em) scale(1.3); opacity: 0; }
+}
+/* Keeps the page still until the screen lifts. */
+html:has(.loader-locked) {
+  overflow: hidden;
+  animation: loader-unlock 0s 10s forwards;
+}
+@keyframes loader-unlock {
+  to { overflow: visible; }
+}
+/* If the script never arrives, the screen still gets out of the way. */
+.loader-failsafe {
+  animation: loader-failsafe 0s 10s forwards;
+}
+@keyframes loader-failsafe {
+  to { visibility: hidden; }
 }
