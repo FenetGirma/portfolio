@@ -71,7 +71,7 @@ export default function Testimonial() {
         <div className="flex items-center justify-center gap-8 md:gap-12 w-full">
           {/* Main Active Testimonial Card */}
           <div
-            className={`w-full max-w-[520px] bg-white border border-gray-950 rounded-xs overflow-hidden transition-all duration-300 shadow-sm ${
+            className={`w-full max-w-[520px] md:max-w-[440px] lg:max-w-[520px] bg-white border border-gray-950 rounded-xs overflow-hidden transition-all duration-300 shadow-sm ${
               isAnimating ? "opacity-50 scale-[0.98]" : "opacity-100 scale-100"
             }`}
           >
@@ -174,7 +174,7 @@ export default function Testimonial() {
                     }, 150)
                   }
                 }}
-                className={`h-2 rounded-full transition-all duration-300 cursor-pointer ${
+                className={`relative before:absolute before:-inset-x-1 before:-inset-y-4 before:content-[''] h-2 rounded-full transition-all duration-300 cursor-pointer ${
                   index === currentIndex ? "w-7 bg-primary" : "w-2 bg-gray-300 hover:bg-gray-400"
                 }`}
                 aria-label={`Go to testimonial ${index + 1}`}

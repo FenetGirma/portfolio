@@ -455,7 +455,7 @@ function Sheet({
           </span>
         </h3>
 
-        <div className="mt-5 flex flex-col gap-5 lg:mt-auto lg:flex-row lg:items-stretch lg:justify-between lg:gap-10 lg:pt-5">
+        <div className="mt-5 flex flex-col gap-5 lg:mt-auto lg:portrait:mt-6 lg:flex-row lg:items-stretch lg:justify-between lg:gap-10 lg:pt-5">
           <div className="shrink-0">
             <Frame project={project} live={live} inFrame={inFrame} onOpen={openLive} onClose={closeLive} held={held} setHeld={setHeld}>
               {(near || !stacked) && (

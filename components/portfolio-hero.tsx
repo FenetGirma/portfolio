@@ -25,7 +25,7 @@ export function PortfolioHero() {
     <div className="relative min-h-screen bg-background overflow-hidden">
       <div className="relative flex min-h-screen flex-col px-6 py-8 md:px-12 md:py-12">
         <motion.header
-          className="relative z-10 mb-16 flex items-center justify-between border-b border-black/8 pb-6 md:mb-8"
+          className="relative z-10 mb-16 flex items-center justify-between max-[379px]:flex-col max-[379px]:items-start max-[379px]:gap-5 border-b border-black/8 pb-6 md:mb-8"
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
@@ -41,7 +41,7 @@ export function PortfolioHero() {
                 href="https://github.com/FenetGirma"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-gray-900 hover:text-black transition-all"
+                className="relative before:absolute before:-inset-x-2 before:-inset-y-3 before:content-[''] text-gray-900 hover:text-black transition-all"
                 aria-label="GitHub"
                 whileHover={{ scale: 1.2, rotate: 6 }}
                 whileTap={{ scale: 0.95 }}
@@ -52,7 +52,7 @@ export function PortfolioHero() {
                 href="https://www.linkedin.com/in/fenet-girma-6720522a2/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-gray-900 hover:text-black transition-all"
+                className="relative before:absolute before:-inset-x-2 before:-inset-y-3 before:content-[''] text-gray-900 hover:text-black transition-all"
                 aria-label="LinkedIn"
                 whileHover={{ scale: 1.2, rotate: -6 }}
                 whileTap={{ scale: 0.95 }}
@@ -63,12 +63,12 @@ export function PortfolioHero() {
           </div>
 
           <nav className="w-full">
-            <div className="flex justify-end gap-3 sm:gap-6 md:gap-12">
+            <div className="flex justify-end max-[379px]:justify-between gap-3 sm:gap-6 md:gap-12">
               {navItems.map((item, index) => (
                 <motion.a
                   key={item.label}
                   href={item.href}
-                  className="relative font-serif text-[11px] sm:text-xs md:text-sm uppercase text-gray-800 transition-colors duration-300 hover:text-black"
+                  className="relative before:absolute before:-inset-x-1.5 before:-inset-y-3.5 before:content-[''] font-serif text-[11px] sm:text-xs md:text-sm uppercase text-gray-800 transition-colors duration-300 hover:text-black"
                   initial={{ opacity: 0, y: -10 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: 0.1 + index * 0.08 }}
@@ -142,12 +142,12 @@ export function PortfolioHero() {
             </h1>
           </motion.div>
 
-          <div className="grid w-full grid-cols-1 md:grid-cols-[0.5fr_3.5fr_1.5fr] md:items-end gap-3 md:gap-4 -mt-2 md:-mt-8 lg:-mt-12 relative z-10">
-            <div className="hidden md:block" />
+          <div className="grid w-full grid-cols-1 md:grid-cols-[1.35fr_1fr] lg:grid-cols-[0.5fr_3.5fr_1.5fr] md:items-end gap-3 md:gap-4 -mt-2 md:-mt-8 lg:-mt-12 relative z-10">
+            <div className="hidden lg:block" />
 
             {/* Central Portrait - Big, Grand & Perfectly Centered */}
             <motion.div
-              className="flex justify-center items-center"
+              className="flex justify-center items-center md:max-lg:-ml-10 md:max-lg:w-[calc(100%+6rem)]"
               initial={{ opacity: 0, scale: 0.94 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 1, delay: 0.7, ease: [0.16, 1, 0.3, 1] }}
@@ -169,7 +169,7 @@ export function PortfolioHero() {
                     alt="Fenet Girma"
                     width={1200}
                     height={1200}
-                    className="h-auto w-full object-contain mx-auto scale-[1.10] origin-center"
+                    className="h-auto w-full object-contain mx-auto scale-[1.10] origin-center max-md:translate-x-[6.9%]"
                     priority
                   />
                 </motion.div>
@@ -177,7 +177,7 @@ export function PortfolioHero() {
             </motion.div>
 
             <motion.div
-              className="flex flex-col justify-end gap-5 md:-ml-24 lg:-ml-32 mt-6 md:mt-0 max-w-lg pb-2 z-10"
+              className="flex flex-col justify-end gap-5 md:-ml-6 lg:-ml-32 mt-6 md:mt-0 max-w-lg pb-2 z-10"
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.9, delay: 0.9, ease: [0.16, 1, 0.3, 1] }}
@@ -191,23 +191,23 @@ export function PortfolioHero() {
                 </p>
 
                 <div className="py-1">
-                  <h2 className="text-3xl sm:text-4xl md:text-[2.6rem] font-black uppercase tracking-tight leading-[0.95]">
+                  <h2 className="text-3xl sm:text-4xl md:text-[2.1rem] lg:text-[2.6rem] font-black uppercase tracking-tight leading-[0.95]">
                     ENGAGING
                   </h2>
                   <div className="flex items-baseline gap-2.5 my-0.5">
                     <span className="font-serif italic text-4xl sm:text-5xl md:text-5xl font-normal text-black/50">&</span>
-                    <h2 className="text-3xl sm:text-4xl md:text-[2.6rem] font-black uppercase tracking-tight leading-[0.95]">
+                    <h2 className="text-3xl sm:text-4xl md:text-[2.1rem] lg:text-[2.6rem] font-black uppercase tracking-tight leading-[0.95]">
                       INTUITIVE
                     </h2>
                   </div>
-                  <h2 className="text-2xl sm:text-3xl md:text-4xl font-black uppercase tracking-tight leading-none text-black/90">
+                  <h2 className="text-2xl sm:text-3xl md:text-[1.7rem] lg:text-4xl font-black uppercase tracking-tight leading-none text-black/90">
                     WEB EXPERIENCES.
                   </h2>
                 </div>
               </div>
 
               {/* Recruiter-Focused Capability Matrix */}
-              <div className="grid grid-cols-2 gap-1.5 sm:gap-2 text-[9.5px] sm:text-[10.5px] font-mono tracking-wider uppercase text-black/75 border-y border-black/10 py-3">
+              <div className="grid grid-cols-2 gap-1.5 sm:gap-2 text-[10.5px] font-mono tracking-wider uppercase text-black/75 border-y border-black/10 py-3">
                 <span>FRONTEND DEVELOPMENT</span>
                 <span>FULL-STACK SYSTEMS</span>
                 <span>PRODUCT THINKING</span>

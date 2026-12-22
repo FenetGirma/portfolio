@@ -44,13 +44,13 @@ export default function ContactHero() {
           <div className="text-left sm:text-right">
             <a
               href="tel:+251970386940"
-              className="block text-base sm:text-lg md:text-xl font-bold text-gray-900 hover:text-black hover:scale-[1.02] transition-all"
+              className="block py-1 text-base sm:text-lg md:text-xl font-bold text-gray-900 hover:text-black hover:scale-[1.02] transition-all"
             >
               +251 970386940
             </a>
             <a
               href="mailto:fenutigist@gmail.com"
-              className="block text-sm sm:text-base md:text-lg font-bold text-gray-900 hover:text-black hover:scale-[1.02] transition-all"
+              className="block py-1 text-sm sm:text-base md:text-lg font-bold text-gray-900 hover:text-black hover:scale-[1.02] transition-all"
             >
               fenutigist@gmail.com
             </a>
@@ -61,7 +61,7 @@ export default function ContactHero() {
               href="https://t.me/fenuItefaq"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-1 underline decoration-gray-900 hover:text-black hover:font-bold transition-all"
+              className="relative before:absolute before:-inset-x-1.5 before:-inset-y-3.5 before:content-[''] flex items-center gap-1 underline decoration-gray-900 hover:text-black hover:font-bold transition-all"
             >
               TELEGRAM <ArrowUpRight className="w-3 h-3" />
             </a>
@@ -69,7 +69,7 @@ export default function ContactHero() {
               href="https://github.com/FenetGirma"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-1 underline decoration-gray-900 hover:text-black hover:font-bold transition-all"
+              className="relative before:absolute before:-inset-x-1.5 before:-inset-y-3.5 before:content-[''] flex items-center gap-1 underline decoration-gray-900 hover:text-black hover:font-bold transition-all"
             >
               GITHUB <ArrowUpRight className="w-3 h-3" />
             </a>
@@ -78,7 +78,7 @@ export default function ContactHero() {
               href="https://www.linkedin.com/in/fenet-girma-6720522a2/"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-1 underline decoration-gray-900 hover:text-black hover:font-bold transition-all"
+              className="relative before:absolute before:-inset-x-1.5 before:-inset-y-3.5 before:content-[''] flex items-center gap-1 underline decoration-gray-900 hover:text-black hover:font-bold transition-all"
             >
               LINKEDIN <ArrowUpRight className="w-3 h-3" />
             </a>
@@ -107,13 +107,13 @@ export default function ContactHero() {
         </main>
 
         {/* Bottom Info Bar */}
-        <footer className="flex flex-col md:flex-row items-center justify-between gap-4 sm:gap-6 px-6 sm:px-8 md:px-12 pb-6 sm:pb-8 text-xs">
-          <div className="flex flex-wrap justify-center sm:justify-start gap-4 sm:gap-8 md:gap-12 text-gray-900 font-medium text-xs sm:text-sm tracking-wider sm:tracking-widest">
+        <footer className="flex flex-col xl:flex-row items-center justify-between gap-2 xl:gap-6 px-6 sm:px-8 md:px-12 pb-6 sm:pb-8 text-xs">
+          <div className="flex flex-wrap justify-center gap-x-4 max-[359px]:gap-x-2 max-[359px]:text-[11px] max-[359px]:tracking-normal sm:gap-x-8 md:gap-x-12 text-gray-900 font-medium text-xs sm:text-sm tracking-wider sm:tracking-widest">
             <Link
               href="https://www.linkedin.com/in/fenet-girma-6720522a2/"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-black hover:font-bold transition-colors"
+              className="py-2.5 hover:text-black hover:font-bold transition-colors"
             >
               [ LINKEDIN ]
             </Link>
@@ -121,7 +121,7 @@ export default function ContactHero() {
               href="https://github.com/FenetGirma"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-black hover:font-bold transition-colors"
+              className="py-2.5 hover:text-black hover:font-bold transition-colors"
             >
               [ GITHUB ]
             </Link>
@@ -129,13 +129,13 @@ export default function ContactHero() {
               href="https://t.me/fenuItefaq"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-black hover:font-bold transition-colors"
+              className="py-2.5 hover:text-black hover:font-bold transition-colors"
             >
               [ TELEGRAM ]
             </Link>
           </div>
 
-          <div className="flex flex-wrap justify-center md:justify-end gap-3 sm:gap-6 md:gap-12 text-center md:text-right text-[10px] sm:text-xs text-gray-600">
+          <div className="flex flex-wrap justify-center xl:justify-end gap-x-3 gap-y-1.5 sm:gap-x-6 md:gap-x-12 text-center xl:text-right text-[11px] sm:text-xs text-gray-600">
             <span>
               ADDIS ABABA, ETHIOPIA: (GMT+3){" "}
               {time}
