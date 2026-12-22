@@ -6,7 +6,6 @@ import { PortfolioHero } from "@/components/portfolio-hero"
 import { AboutSection } from "@/components/about"
 import ProjectSheets from "@/components/project-sheets"
 import ContactHero from "@/components/contact"
-import { SleepyTab } from "@/components/sleepy-tab"
 import Testimonial from "@/components/testimonial"
 
 export default function Home() {
@@ -14,7 +13,6 @@ export default function Home() {
 
   return (
     <>
-      <SleepyTab />
       <LoadingScreen onReveal={() => setRevealed(true)} />
       <main>
         {/* A new key replays the hero's entrance as the loading screen lifts. */}
