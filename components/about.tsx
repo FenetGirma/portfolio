@@ -168,7 +168,7 @@ export function AboutSection() {
             items={[
               <span key="a0">BRUH ENAT HACKATHON – <Winner /></span>,
               <span key="a1">ALX HOSPITALITY HACKATHON – <strong className="font-bold text-gray-950">RUNNER UP</strong></span>,
-              <span key="a2">REBOOT THE EARTH HACKATHON – <strong className="font-bold text-gray-950">RUNNER UP</strong></span>,
+              <span key="a2">REBOOT THE EARTH HACKATHON – <strong className="font-bold text-gray-950">3RD PLACE</strong></span>,
               <span key="a3">AI FOR IMPACT HACKATHON – <strong className="font-bold text-gray-950">SEMIFINALIST</strong></span>,
               <span key="a4">YENEGEW KEN HACKATHON – <strong className="font-bold text-gray-950">RUNNER UP</strong></span>,
             ]}
